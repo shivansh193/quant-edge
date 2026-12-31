@@ -1,0 +1,2058 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-31",
+  "data_through": "2026-12-31",
+  "generated_at_utc": "2026-12-31T20:28:08.559518248+00:00",
+  "code_version": "0a548aa",
+  "strategy": "morning: default composite",
+  "macro_on": true,
+  "vix": null,
+  "universe_size": 317,
+  "universe_hash": "a7775b7fa359ba6177b8eb81544a9f0842101f9e0cdb89a3417707f999033682",
+  "picks": [
+    {
+      "ticker": "CRL",
+      "rank": 1,
+      "composite": 71.0489818,
+      "momentum_raw": 0.833497902,
+      "fundamental_raw": -0.0740422828,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0,
+      "signals_available": 2,
+      "missing_signals": [
+        "insider",
+        "sentiment",
+        "pairs"
+      ]
+    },
+    {
+      "ticker": "ILMN",
+      "rank": 2,
+      "composite": 70.2841132,
+      "momentum_raw": 0.580353149,
+      "fundamental_raw": 0.196077204,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0,
+      "signals_available": 2,
+      "missing_signals": [
+        "insider",
+        "sentiment",
+        "pairs"
+      ]
+    },
+    {
+      "ticker": "TGT",
+      "rank": 3,
+      "composite": 69.8129667,
+      "momentum_raw": 0.842101498,
+      "fundamental_raw": 0.0908460356,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0135971691,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "VTRS",
+      "rank": 4,
+      "composite": 68.83844,
+      "momentum_raw": 0.875598428,
+      "fundamental_raw": -0.0394795095,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0728567257,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "NUE",
+      "rank": 5,
+      "composite": 68.0810031,
+      "momentum_raw": 0.60221319,
+      "fundamental_raw": 0.0693442387,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.367560178,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "APA",
+      "rank": 6,
+      "composite": 67.9198328,
+      "momentum_raw": 0.758845419,
+      "fundamental_raw": 0.179159331,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.143771996,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "rank": 7,
+      "composite": 67.7213475,
+      "momentum_raw": 0.899880709,
+      "fundamental_raw": 0.0534523216,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.234856184,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "VLO",
+      "rank": 8,
+      "composite": 66.3359555,
+      "momentum_raw": 0.842974491,
+      "fundamental_raw": -0.0104926813,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.143771996,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "rank": 9,
+      "composite": 65.9072324,
+      "momentum_raw": 0.54723668,
+      "fundamental_raw": 0.374073633,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.233254394,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "TWLO",
+      "rank": 10,
+      "composite": 65.3435621,
+      "momentum_raw": 0.702847642,
+      "fundamental_raw": 0.156736016,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.234856184,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "RVTY",
+      "rank": 11,
+      "composite": 65.1872673,
+      "momentum_raw": 0.497546673,
+      "fundamental_raw": 0.0711837551,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0,
+      "signals_available": 2,
+      "missing_signals": [
+        "insider",
+        "sentiment",
+        "pairs"
+      ]
+    },
+    {
+      "ticker": "PANW",
+      "rank": 12,
+      "composite": 65.1377447,
+      "momentum_raw": 0.864817271,
+      "fundamental_raw": -0.0491533116,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.234856184,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "TRV",
+      "rank": 13,
+      "composite": 64.8596656,
+      "momentum_raw": 0.516432035,
+      "fundamental_raw": 0.129108895,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.138856561,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "rank": 14,
+      "composite": 64.5439347,
+      "momentum_raw": 0.825830609,
+      "fundamental_raw": -0.0902731915,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.143771996,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "rank": 15,
+      "composite": 64.4602689,
+      "momentum_raw": 0.757587019,
+      "fundamental_raw": 0.0406232721,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.233254394,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "V",
+      "rank": 16,
+      "composite": 64.1528588,
+      "momentum_raw": 0.451824807,
+      "fundamental_raw": 0.230167091,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0336720569,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "SJM",
+      "rank": 17,
+      "composite": 64.0818726,
+      "momentum_raw": 0.501440737,
+      "fundamental_raw": -0.00274828566,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.316007112,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "PSX",
+      "rank": 18,
+      "composite": 63.6384309,
+      "momentum_raw": 0.747218836,
+      "fundamental_raw": -0.0466472751,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.143771996,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "GWW",
+      "rank": 19,
+      "composite": 63.5639559,
+      "momentum_raw": 0.532842698,
+      "fundamental_raw": 0.0543475118,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.109704636,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "WST",
+      "rank": 20,
+      "composite": 63.3618927,
+      "momentum_raw": 0.570191868,
+      "fundamental_raw": 0.125315453,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.102132842,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "DGX",
+      "rank": 21,
+      "composite": 63.2025092,
+      "momentum_raw": 0.441818823,
+      "fundamental_raw": 0.050727817,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0,
+      "signals_available": 2,
+      "missing_signals": [
+        "insider",
+        "sentiment",
+        "pairs"
+      ]
+    },
+    {
+      "ticker": "CSX",
+      "rank": 22,
+      "composite": 63.1413102,
+      "momentum_raw": 0.455074964,
+      "fundamental_raw": 0.0958771502,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.156577112,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "ROIV",
+      "rank": 23,
+      "composite": 63.1109326,
+      "momentum_raw": 0.676620246,
+      "fundamental_raw": -0.0371070368,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.0677083899,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "CHD",
+      "rank": 24,
+      "composite": 63.0384192,
+      "momentum_raw": 0.497025779,
+      "fundamental_raw": 0.114162003,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0325975627,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "rank": 25,
+      "composite": 62.8381201,
+      "momentum_raw": 0.371264122,
+      "fundamental_raw": 0.207594995,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.109704636,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "ALL",
+      "rank": 26,
+      "composite": 62.7337004,
+      "momentum_raw": 0.395033264,
+      "fundamental_raw": 0.155733369,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.138856561,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "AIZ",
+      "rank": 27,
+      "composite": 62.6547271,
+      "momentum_raw": 0.589960223,
+      "fundamental_raw": -0.0826014859,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.138856561,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "CB",
+      "rank": 28,
+      "composite": 62.3403583,
+      "momentum_raw": 0.335945036,
+      "fundamental_raw": 0.204612085,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.138856561,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "COP",
+      "rank": 29,
+      "composite": 62.2813948,
+      "momentum_raw": 0.552257257,
+      "fundamental_raw": 0.1113126,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": -0.143771996,
+      "signals_available": 3,
+      "missing_signals": [
+        "insider",
+        "sentiment"
+      ]
+    },
+    {
+      "ticker": "LH",
+      "rank": 30,
+      "composite": 62.2405724,
+      "momentum_raw": 0.438645503,
+      "fundamental_raw": 0.0122105836,
+      "insider_raw": 0.0,
+      "sentiment_raw": 0.0,
+      "pairs_raw": 0.0,
+      "signals_available": 2,
+      "missing_signals": [
+        "insider",
+        "sentiment",
+        "pairs"
+      ]
+    }
+  ],
+  "ranking": [
+    {
+      "ticker": "CRL",
+      "composite": 71.0489818,
+      "signals_available": 2
+    },
+    {
+      "ticker": "ILMN",
+      "composite": 70.2841132,
+      "signals_available": 2
+    },
+    {
+      "ticker": "TGT",
+      "composite": 69.8129667,
+      "signals_available": 3
+    },
+    {
+      "ticker": "VTRS",
+      "composite": 68.83844,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NUE",
+      "composite": 68.0810031,
+      "signals_available": 3
+    },
+    {
+      "ticker": "APA",
+      "composite": 67.9198328,
+      "signals_available": 3
+    },
+    {
+      "ticker": "OKTA",
+      "composite": 67.7213475,
+      "signals_available": 3
+    },
+    {
+      "ticker": "VLO",
+      "composite": 66.3359555,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MU",
+      "composite": 65.9072324,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TWLO",
+      "composite": 65.3435621,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RVTY",
+      "composite": 65.1872673,
+      "signals_available": 2
+    },
+    {
+      "ticker": "PANW",
+      "composite": 65.1377447,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TRV",
+      "composite": 64.8596656,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MPC",
+      "composite": 64.5439347,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AMD",
+      "composite": 64.4602689,
+      "signals_available": 3
+    },
+    {
+      "ticker": "V",
+      "composite": 64.1528588,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SJM",
+      "composite": 64.0818726,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PSX",
+      "composite": 63.6384309,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GWW",
+      "composite": 63.5639559,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WST",
+      "composite": 63.3618927,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DGX",
+      "composite": 63.2025092,
+      "signals_available": 2
+    },
+    {
+      "ticker": "CSX",
+      "composite": 63.1413102,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ROIV",
+      "composite": 63.1109326,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CHD",
+      "composite": 63.0384192,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FAST",
+      "composite": 62.8381201,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ALL",
+      "composite": 62.7337004,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AIZ",
+      "composite": 62.6547271,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CB",
+      "composite": 62.3403583,
+      "signals_available": 3
+    },
+    {
+      "ticker": "COP",
+      "composite": 62.2813948,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LH",
+      "composite": 62.2405724,
+      "signals_available": 2
+    },
+    {
+      "ticker": "CRWD",
+      "composite": 62.2349417,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CBOE",
+      "composite": 62.0637929,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BEN",
+      "composite": 61.9878611,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CME",
+      "composite": 61.8441342,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FTNT",
+      "composite": 61.7967101,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KO",
+      "composite": 61.7726004,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CF",
+      "composite": 61.6110386,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ACGL",
+      "composite": 61.4499346,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DLTR",
+      "composite": 61.3476342,
+      "signals_available": 3
+    },
+    {
+      "ticker": "A",
+      "composite": 61.2832131,
+      "signals_available": 2
+    },
+    {
+      "ticker": "BDX",
+      "composite": 61.2220163,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BIIB",
+      "composite": 61.0520652,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DE",
+      "composite": 60.7401056,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PG",
+      "composite": 60.7013475,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TXN",
+      "composite": 60.6749332,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MO",
+      "composite": 60.5984292,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EOG",
+      "composite": 60.5683386,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AMGN",
+      "composite": 60.4166379,
+      "signals_available": 3
+    },
+    {
+      "ticker": "VRSN",
+      "composite": 60.3326762,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NTAP",
+      "composite": 60.3243776,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CPAY",
+      "composite": 60.2828741,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BNY",
+      "composite": 60.0818652,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WSM",
+      "composite": 60.0057901,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CINF",
+      "composite": 59.9498283,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MA",
+      "composite": 59.8813305,
+      "signals_available": 3
+    },
+    {
+      "ticker": "UNP",
+      "composite": 59.7233597,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ABBV",
+      "composite": 59.6138928,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TMO",
+      "composite": 59.5958876,
+      "signals_available": 2
+    },
+    {
+      "ticker": "ECHO",
+      "composite": 59.5162359,
+      "signals_available": 2
+    },
+    {
+      "ticker": "ED",
+      "composite": 59.481754,
+      "signals_available": 3
+    },
+    {
+      "ticker": "JNJ",
+      "composite": 59.3639212,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LLY",
+      "composite": 59.1816319,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EW",
+      "composite": 59.1599803,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MET",
+      "composite": 58.8301492,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AFL",
+      "composite": 58.8273736,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NEM",
+      "composite": 58.8053783,
+      "signals_available": 3
+    },
+    {
+      "ticker": "REGN",
+      "composite": 58.6161555,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CVX",
+      "composite": 58.4672692,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NDAQ",
+      "composite": 58.418392,
+      "signals_available": 3
+    },
+    {
+      "ticker": "USB",
+      "composite": 58.3619777,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MRK",
+      "composite": 58.2994718,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RSG",
+      "composite": 58.2280143,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TRGP",
+      "composite": 58.2105012,
+      "signals_available": 3
+    },
+    {
+      "ticker": "STLD",
+      "composite": 57.9134899,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PTC",
+      "composite": 57.8854826,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WAB",
+      "composite": 57.8692239,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MRNA",
+      "composite": 57.7767717,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ICE",
+      "composite": 57.7644083,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DXCM",
+      "composite": 57.7400994,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DIS",
+      "composite": 57.6465792,
+      "signals_available": 3
+    },
+    {
+      "ticker": "VRTX",
+      "composite": 57.5719897,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MSFT",
+      "composite": 57.542584,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KDP",
+      "composite": 57.4941145,
+      "signals_available": 3
+    },
+    {
+      "ticker": "JKHY",
+      "composite": 57.4324908,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DG",
+      "composite": 57.3786275,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LNG",
+      "composite": 57.1044237,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MTD",
+      "composite": 57.0748178,
+      "signals_available": 2
+    },
+    {
+      "ticker": "ULTA",
+      "composite": 56.9955164,
+      "signals_available": 3
+    },
+    {
+      "ticker": "XOM",
+      "composite": 56.9580593,
+      "signals_available": 3
+    },
+    {
+      "ticker": "STT",
+      "composite": 56.777034,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PNC",
+      "composite": 56.7203129,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RMD",
+      "composite": 56.577418,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DAL",
+      "composite": 56.5669949,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MSCI",
+      "composite": 56.5550081,
+      "signals_available": 3
+    },
+    {
+      "ticker": "J",
+      "composite": 56.496492,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BBY",
+      "composite": 56.4703873,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DHR",
+      "composite": 56.3768427,
+      "signals_available": 2
+    },
+    {
+      "ticker": "EVRG",
+      "composite": 56.3569939,
+      "signals_available": 3
+    },
+    {
+      "ticker": "OXY",
+      "composite": 56.3291613,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CL",
+      "composite": 56.2322664,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BMY",
+      "composite": 56.2256297,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PFE",
+      "composite": 56.2027446,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AWK",
+      "composite": 56.0953297,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KHC",
+      "composite": 56.0514003,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MTB",
+      "composite": 56.0138003,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PFG",
+      "composite": 55.9679134,
+      "signals_available": 3
+    },
+    {
+      "ticker": "IDXX",
+      "composite": 55.964182,
+      "signals_available": 2
+    },
+    {
+      "ticker": "ADI",
+      "composite": 55.9277701,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MDT",
+      "composite": 55.7463715,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FDS",
+      "composite": 55.7340533,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ROP",
+      "composite": 55.6933501,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BLK",
+      "composite": 55.5219008,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GEN",
+      "composite": 55.4582618,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PNW",
+      "composite": 55.4245821,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BAX",
+      "composite": 55.4199005,
+      "signals_available": 3
+    },
+    {
+      "ticker": "VZ",
+      "composite": 55.3169729,
+      "signals_available": 2
+    },
+    {
+      "ticker": "HRL",
+      "composite": 55.1897581,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GL",
+      "composite": 55.1835648,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ZBH",
+      "composite": 55.1786402,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GILD",
+      "composite": 55.144059,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RF",
+      "composite": 55.1285294,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CDW",
+      "composite": 55.02945,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NTRS",
+      "composite": 54.9653809,
+      "signals_available": 3
+    },
+    {
+      "ticker": "INCY",
+      "composite": 54.9574489,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WAT",
+      "composite": 54.9506759,
+      "signals_available": 2
+    },
+    {
+      "ticker": "FFIV",
+      "composite": 54.8654495,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ADP",
+      "composite": 54.7615754,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ROST",
+      "composite": 54.7452142,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HON",
+      "composite": 54.7387804,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PRU",
+      "composite": 54.6572906,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GEHC",
+      "composite": 54.6482502,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PLTR",
+      "composite": 54.6415734,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AIG",
+      "composite": 54.5642776,
+      "signals_available": 3
+    },
+    {
+      "ticker": "IQV",
+      "composite": 54.5155142,
+      "signals_available": 2
+    },
+    {
+      "ticker": "PWR",
+      "composite": 54.4935962,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SWKS",
+      "composite": 54.4545424,
+      "signals_available": 3
+    },
+    {
+      "ticker": "JPM",
+      "composite": 54.4053207,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LMT",
+      "composite": 54.3916326,
+      "signals_available": 3
+    },
+    {
+      "ticker": "STE",
+      "composite": 54.3514967,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MNST",
+      "composite": 54.2875861,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KMB",
+      "composite": 54.2857909,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ACN",
+      "composite": 54.1600902,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ORLY",
+      "composite": 53.8912309,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FITB",
+      "composite": 53.5456082,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GM",
+      "composite": 53.3641972,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CFG",
+      "composite": 53.307038,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PAYX",
+      "composite": 53.1526726,
+      "signals_available": 3
+    },
+    {
+      "ticker": "COST",
+      "composite": 53.1414995,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EL",
+      "composite": 53.1257957,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DUK",
+      "composite": 53.0883706,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AEE",
+      "composite": 53.0281412,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KEY",
+      "composite": 52.9823785,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LYV",
+      "composite": 52.9803728,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LUV",
+      "composite": 52.9521564,
+      "signals_available": 3
+    },
+    {
+      "ticker": "D",
+      "composite": 52.9184767,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WRB",
+      "composite": 52.9124044,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CMCSA",
+      "composite": 52.7765328,
+      "signals_available": 2
+    },
+    {
+      "ticker": "SLB",
+      "composite": 52.7194665,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TROW",
+      "composite": 52.6667696,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NSC",
+      "composite": 52.5481684,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FIX",
+      "composite": 52.4358825,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NXPI",
+      "composite": 52.4228985,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EIX",
+      "composite": 52.3895464,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LNT",
+      "composite": 52.285348,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PGR",
+      "composite": 52.2499632,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TFC",
+      "composite": 52.1998458,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PM",
+      "composite": 52.1934946,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GPC",
+      "composite": 52.1032677,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ES",
+      "composite": 52.0018098,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PYPL",
+      "composite": 51.9952559,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SPGI",
+      "composite": 51.8777308,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WEC",
+      "composite": 51.8673179,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NEE",
+      "composite": 51.8315723,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FOXA",
+      "composite": 51.706317,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CTSH",
+      "composite": 51.6810248,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FOX",
+      "composite": 51.6138248,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ODFL",
+      "composite": 51.593983,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WMT",
+      "composite": 51.5593702,
+      "signals_available": 3
+    },
+    {
+      "ticker": "OKE",
+      "composite": 51.5085908,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ETR",
+      "composite": 51.447776,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MMM",
+      "composite": 51.4423066,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HIG",
+      "composite": 51.4221663,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KMI",
+      "composite": 51.4160659,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FCX",
+      "composite": 51.2808497,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AZO",
+      "composite": 51.2643911,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MRVL",
+      "composite": 51.253164,
+      "signals_available": 3
+    },
+    {
+      "ticker": "STZ",
+      "composite": 51.0847476,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DVN",
+      "composite": 50.8708149,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RTX",
+      "composite": 50.8415969,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DOW",
+      "composite": 50.741613,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SOLV",
+      "composite": 50.7332824,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ATO",
+      "composite": 50.6848045,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BR",
+      "composite": 50.6821174,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CLX",
+      "composite": 50.6702693,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TPR",
+      "composite": 50.6328204,
+      "signals_available": 3
+    },
+    {
+      "ticker": "XYZ",
+      "composite": 50.59888,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AMP",
+      "composite": 50.5809527,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SO",
+      "composite": 50.5020422,
+      "signals_available": 3
+    },
+    {
+      "ticker": "IT",
+      "composite": 50.4763228,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HAL",
+      "composite": 50.4554869,
+      "signals_available": 3
+    },
+    {
+      "ticker": "IVZ",
+      "composite": 50.4176357,
+      "signals_available": 3
+    },
+    {
+      "ticker": "VMC",
+      "composite": 50.3905538,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MPWR",
+      "composite": 50.3857143,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NI",
+      "composite": 50.3739579,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ALGN",
+      "composite": 50.3340408,
+      "signals_available": 3
+    },
+    {
+      "ticker": "APH",
+      "composite": 50.2788845,
+      "signals_available": 3
+    },
+    {
+      "ticker": "XEL",
+      "composite": 50.2664736,
+      "signals_available": 3
+    },
+    {
+      "ticker": "UAL",
+      "composite": 50.2508065,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GE",
+      "composite": 50.2459798,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RL",
+      "composite": 50.1359385,
+      "signals_available": 3
+    },
+    {
+      "ticker": "C",
+      "composite": 50.1257335,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RJF",
+      "composite": 49.9575089,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FANG",
+      "composite": 49.9378745,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MKC",
+      "composite": 49.8487841,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AEP",
+      "composite": 49.6889193,
+      "signals_available": 3
+    },
+    {
+      "ticker": "L",
+      "composite": 49.6534873,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SCHW",
+      "composite": 49.5268705,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NWSA",
+      "composite": 49.3020199,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TYL",
+      "composite": 49.2451532,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GD",
+      "composite": 49.1722998,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GLW",
+      "composite": 49.0492061,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SNPS",
+      "composite": 49.0113969,
+      "signals_available": 3
+    },
+    {
+      "ticker": "IBKR",
+      "composite": 48.8647079,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FERG",
+      "composite": 48.8589989,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WMB",
+      "composite": 48.7041447,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MLM",
+      "composite": 48.695945,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ABT",
+      "composite": 48.5768945,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HWM",
+      "composite": 48.507921,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WM",
+      "composite": 48.4941433,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CASY",
+      "composite": 48.4386896,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WFC",
+      "composite": 48.3147782,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SYF",
+      "composite": 48.2239539,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PCAR",
+      "composite": 48.1767416,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MCO",
+      "composite": 48.1274021,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GDDY",
+      "composite": 48.1123842,
+      "signals_available": 3
+    },
+    {
+      "ticker": "WDAY",
+      "composite": 47.9767691,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NWS",
+      "composite": 47.899301,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EXC",
+      "composite": 47.8205708,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CAT",
+      "composite": 47.4834651,
+      "signals_available": 3
+    },
+    {
+      "ticker": "IBM",
+      "composite": 47.4812191,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EME",
+      "composite": 47.4433548,
+      "signals_available": 3
+    },
+    {
+      "ticker": "QCOM",
+      "composite": 47.2177312,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TKO",
+      "composite": 47.1903472,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CRM",
+      "composite": 47.1745069,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TPL",
+      "composite": 47.1320864,
+      "signals_available": 3
+    },
+    {
+      "ticker": "INTC",
+      "composite": 47.0792603,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CDNS",
+      "composite": 47.0493268,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GS",
+      "composite": 47.0340991,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ON",
+      "composite": 47.0161273,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FE",
+      "composite": 46.9996683,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TEL",
+      "composite": 46.9765069,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ISRG",
+      "composite": 46.912891,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DDOG",
+      "composite": 46.8753543,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MS",
+      "composite": 46.7272102,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ADSK",
+      "composite": 46.6955561,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TDG",
+      "composite": 46.6323813,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SYK",
+      "composite": 46.617279,
+      "signals_available": 3
+    },
+    {
+      "ticker": "GIS",
+      "composite": 46.5176776,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PPL",
+      "composite": 46.5138548,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CNP",
+      "composite": 46.2945341,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SRE",
+      "composite": 45.8119291,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BKR",
+      "composite": 45.6841732,
+      "signals_available": 3
+    },
+    {
+      "ticker": "DTE",
+      "composite": 45.5547273,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NOC",
+      "composite": 45.431071,
+      "signals_available": 3
+    },
+    {
+      "ticker": "COF",
+      "composite": 45.2892524,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AXP",
+      "composite": 45.2768704,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TSLA",
+      "composite": 45.2307328,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FLEX",
+      "composite": 45.2279986,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EQT",
+      "composite": 45.2271755,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BAC",
+      "composite": 44.6481152,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HBAN",
+      "composite": 44.4311046,
+      "signals_available": 3
+    },
+    {
+      "ticker": "MCHP",
+      "composite": 44.279011,
+      "signals_available": 3
+    },
+    {
+      "ticker": "COO",
+      "composite": 44.2768852,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TJX",
+      "composite": 44.164777,
+      "signals_available": 3
+    },
+    {
+      "ticker": "RKT",
+      "composite": 43.9537309,
+      "signals_available": 2
+    },
+    {
+      "ticker": "T",
+      "composite": 43.8908688,
+      "signals_available": 2
+    },
+    {
+      "ticker": "TSCO",
+      "composite": 43.6998323,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BX",
+      "composite": 43.1480803,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PEG",
+      "composite": 43.0465849,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PEP",
+      "composite": 43.0272404,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TXT",
+      "composite": 42.9472631,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ARES",
+      "composite": 42.9294806,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NVDA",
+      "composite": 42.8318771,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CMS",
+      "composite": 42.7670629,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ZTS",
+      "composite": 42.658339,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LDOS",
+      "composite": 42.5979088,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AKAM",
+      "composite": 42.4915618,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ADBE",
+      "composite": 42.4424424,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HONA",
+      "composite": 42.0767079,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LHX",
+      "composite": 42.0205521,
+      "signals_available": 3
+    },
+    {
+      "ticker": "KKR",
+      "composite": 41.7260524,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CRH",
+      "composite": 41.4464083,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HII",
+      "composite": 41.381492,
+      "signals_available": 3
+    },
+    {
+      "ticker": "EXE",
+      "composite": 41.3129566,
+      "signals_available": 3
+    },
+    {
+      "ticker": "LULU",
+      "composite": 41.2284411,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AVGO",
+      "composite": 41.1774608,
+      "signals_available": 3
+    },
+    {
+      "ticker": "JBL",
+      "composite": 41.017591,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NFLX",
+      "composite": 40.6550966,
+      "signals_available": 3
+    },
+    {
+      "ticker": "APO",
+      "composite": 40.5846242,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FIS",
+      "composite": 40.0878705,
+      "signals_available": 3
+    },
+    {
+      "ticker": "PCG",
+      "composite": 40.0403031,
+      "signals_available": 3
+    },
+    {
+      "ticker": "UBER",
+      "composite": 39.1202888,
+      "signals_available": 3
+    },
+    {
+      "ticker": "INTU",
+      "composite": 38.4516414,
+      "signals_available": 3
+    },
+    {
+      "ticker": "F",
+      "composite": 38.1605068,
+      "signals_available": 3
+    },
+    {
+      "ticker": "APTV",
+      "composite": 37.9068888,
+      "signals_available": 3
+    },
+    {
+      "ticker": "NOW",
+      "composite": 37.7509517,
+      "signals_available": 3
+    },
+    {
+      "ticker": "TMUS",
+      "composite": 37.3823487,
+      "signals_available": 2
+    },
+    {
+      "ticker": "BSX",
+      "composite": 37.3304866,
+      "signals_available": 3
+    },
+    {
+      "ticker": "ORCL",
+      "composite": 36.7150933,
+      "signals_available": 3
+    },
+    {
+      "ticker": "HOOD",
+      "composite": 36.5420729,
+      "signals_available": 3
+    },
+    {
+      "ticker": "BA",
+      "composite": 35.7201308,
+      "signals_available": 3
+    },
+    {
+      "ticker": "FICO",
+      "composite": 35.2925375,
+      "signals_available": 3
+    },
+    {
+      "ticker": "CHTR",
+      "composite": 35.2110137,
+      "signals_available": 2
+    },
+    {
+      "ticker": "PODD",
+      "composite": 34.7485914,
+      "signals_available": 3
+    },
+    {
+      "ticker": "AXON",
+      "composite": 32.038142,
+      "signals_available": 3
+    },
+    {
+      "ticker": "SKYD",
+      "composite": 31.7552751,
+      "signals_available": 3
+    },
+    {
+      "ticker": "COIN",
+      "composite": 28.639746,
+      "signals_available": 3
+    }
+  ],
+  "prev_hash": "c9fa20634c55071edb45f59eb4a86ddc2fb174158cc6df5258b981494250d2fe",
+  "hash": "63213905ca0fd241490b5969a18fe22706a53364c0fd19930abd5609e723c8bc"
+}
